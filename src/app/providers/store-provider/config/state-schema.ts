@@ -6,6 +6,7 @@ import { ArticleDetailsSchema } from 'entities/article';
 import { ProfileSchema } from 'entities/profile';
 import { UserSchema } from 'entities/user';
 import { LoginSchema } from 'features/auth-by-user-name';
+import { ArticleDetailsCommentSchema } from 'pages/article-details-page';
 import { CombinedState } from 'redux';
 
 export interface StateSchema {
@@ -15,6 +16,7 @@ export interface StateSchema {
   loginForm?: LoginSchema;
   profile?: ProfileSchema;
   articleDetails?: ArticleDetailsSchema;
+  articleDetailsComments?: ArticleDetailsCommentSchema;
 }
 
 export type StateSchemaKey = keyof StateSchema;
